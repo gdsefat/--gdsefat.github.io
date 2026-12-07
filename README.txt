@@ -1,15 +1,17 @@
-# Md Shehabul Hasan Sefat — Personal & Agency Website
+# Sefat Personal Portfolio & Future Graphic It Agency Ltd.
 
-## Preview locally
-Open `index.html` in a browser.
+## Files
+- index.html — responsive bilingual portfolio website
+- assets/sefat-profile.webp — supplied profile photo
+- assets/future-graphic-agency-logo.webp — supplied agency logo
+
+## Preview
+Open index.html in a browser. Keep the `assets` folder beside index.html.
 
 ## Publish with GitHub Pages
-1. Create or open your GitHub repository.
-2. Upload `index.html` to the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch `main` and folder `/ (root)`, then Save.
-6. Wait for GitHub Pages to publish the website.
+1. Upload index.html and the complete assets folder to the root of your GitHub repository.
+2. Go to Settings → Pages.
+3. Select Deploy from a branch, branch `main`, folder `/ (root)`, then Save.
+4. Wait for the published link to appear.
 
-## Before publishing
-Review the phone number, social profile URLs, current job title, education and agency description. Replace any link that does not match your actual profile. The site is responsive and includes an English/Bangla language toggle.
+Before publishing, review contact details and social profile links to ensure they are current.
